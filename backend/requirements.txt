@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+pydantic
+openai
+anthropic[bedrock]
+boto3
+python-dotenv
+python-multipart
+pytest
+httpx
